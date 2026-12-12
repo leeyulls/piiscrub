@@ -14,7 +14,10 @@ python -m unittest test_piiscrub.py
 ```
 
 ## Need the Visual Offline App + AI Reply Restorer + Audit Export?
-Get the single-file HTML **Offline AI Prompt & Log Anonymizer** (EN/KR UI, Luhn card/KR ID detection, custom terms, local file loader, and 1-click AI reply token restoration) on Gumroad (`$6`) — link will be updated upon store release.
+Get the single-file HTML **Offline AI Prompt & Log Anonymizer** (EN/KR UI, Luhn card/KR ID detection, custom terms, local file loader, and 1-click AI reply token restoration):
+- Gumroad ($6): https://jjht77user.gumroad.com/l/jejelo
+- Itch.io ($6): https://leeyullsstudio.itch.io/offline-ai-prompt-anonymizer
 
 ## License
 MIT
+
